@@ -52,4 +52,4 @@ Para el control de código fuente del proyecto se utilizará el flujo [GitFlow](
 
 ## Generalidades del proyecto
 
-
+ABC es una compañía especializada en la intermediación entre empresas en busca de talento tecnológico y profesionales que desean trabajar de manera remota. Actualmente desea modernizar sus operaciones toda vez que el sistema de búsqueda de candidatos presenta problemas de lentitud y confiabilidad, derivados de errores en la transcripción de datos. Adicionalmente, la evaluación imprecisa de candidatos resulta en contrataciones que no cumplen con las expectativas, generando descontento entre los clientes y obligando a reiniciar repetidamente el proceso de búsqueda, lo que impacta negativamente en los plazos acordados. En consecuencia, se lanza este proyecto para implementar un nuevo sistema de gestión de talento de TI que permita optimizar la eficiencia y calidad de los procesos de ABC.
