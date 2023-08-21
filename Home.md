@@ -1,7 +1,5 @@
 # Proyecto final I 
 
-Bienvenido a la documentación del proyecto final
-
 ## Información del equipo de desarrollo
 
 Proyecto: | ABC Jobs |
