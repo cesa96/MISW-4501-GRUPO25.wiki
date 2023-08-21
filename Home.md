@@ -10,7 +10,7 @@ Proyecto: | ABC Jobs |
 
 | Nombre                         | Rol                             | Correo      | Github|
 | ------------------------------ | -----------                     | ----------- | ----------- |
-| César Hernán Garcia            | Team Member                     | ch.garciaa1@uniandes.edu.co | cesa96 |
+| César Hernán Garcia            | Team Member (Líder)             | ch.garciaa1@uniandes.edu.co | cesa96 |
 | Alvaro Andrés Pérez Avilan     | Team Member                     | aa.pereza1@uniandes.edu.co  | PereAnd |
 | Jorge Andres Cardona Ortiz     | Team Member (Coordinador)       | j.cardonao@uniandes.edu.co  | ingecar |
 
