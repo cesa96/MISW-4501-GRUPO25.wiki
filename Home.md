@@ -48,7 +48,7 @@ Los fines de semana el equipo se reúne a la hora acordada para verificar que se
 
 ### Flujo de Trabajo
 
-Para el control de código fuente del proyecto se utilizará el flujo [GitFlow](GitFlow). 
+Para el control de código fuente del proyecto se utilizará el flujo [GitFlow]. 
 
 ## Generalidades del proyecto
 
