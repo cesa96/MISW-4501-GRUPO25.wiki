@@ -1,5 +1,5 @@
 ### Documentación
 
-* [Visión de Arquitectura](Arquitectura)
+* [Visión de Arquitectura](vision-de-arquitectura)
 * [Estrategia de pruebas](Estrategia-de-Pruebas)
 
