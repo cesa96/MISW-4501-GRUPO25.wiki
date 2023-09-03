@@ -1,3 +1,2 @@
-A continuación en encuentra el enlace a los modelos de arquitectura:
+A continuación en encuentran los modelos de arquitectura del proyecto:
 
-[modelos de arquitectura]()
