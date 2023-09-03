@@ -1,0 +1,1 @@
+* [Diseño detallado](diseño-detallado)
