@@ -5,5 +5,5 @@
 * [Hoja de trabajo](Hoja-de-trabajo)
 * [Escenarios de calidad](escenarios-de-calidad)
 * [Modelos de Arquitectura](modelos-de-arquitectura)
-* [Diseño detallado]()
+* [Diseño detallado](diseño-detallado)
 
