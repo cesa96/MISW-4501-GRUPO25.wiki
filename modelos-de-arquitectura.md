@@ -14,5 +14,6 @@ A continuación en encuentran los modelos de arquitectura del proyecto:
 
 ### Modelo de dominio
 
-![Modelo de dominio](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/a4c26572-c9ef-4917-9279-6c4caeeb964a)
+![Modelo de dominio](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/4d5691d7-6f6f-47e4-a823-3991e0b872b6)
+
 
