@@ -1,5 +1,7 @@
 ### Documentación
 
+* [Acta de constitución]()
+* [Edt]()
 * [Visión de Arquitectura](vision-de-arquitectura)
 * [Backlog](https://proyectofinalgrupo25.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 * [Estrategia de pruebas](Estrategia-de-Pruebas)
