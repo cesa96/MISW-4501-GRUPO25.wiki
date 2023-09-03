@@ -3,7 +3,6 @@
 * [Visión de Arquitectura](vision-de-arquitectura)
 * [Backlog](https://proyectofinalgrupo25.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 * [Estrategia de pruebas](Estrategia-de-Pruebas)
-* [Hoja de trabajo](Hoja-de-trabajo)
 * [Escenarios de calidad](escenarios-de-calidad)
 * [Modelos de Arquitectura](modelos-de-arquitectura)
 * [Diseño detallado](diseño-detallado)
