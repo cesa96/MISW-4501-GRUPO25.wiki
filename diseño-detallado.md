@@ -15,3 +15,11 @@ A continuación en encuentra el enlace a los diagramas de diseño detallado del 
 ### Dominio de Microservicios
 
 ![Dominio microservicios](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/702b9e5c-7e54-4f3a-9565-c194839076e6)
+
+### Monitoreo
+
+![Monitoreo](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/e7a7fa05-3f83-4261-b8e7-9a3a3f2c4a0f)
+
+### Escalabilidad
+
+![Escalabilidad](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/b076c135-0e89-4172-b83e-9d8ec984d159)
