@@ -19,17 +19,38 @@ Una de las decisiones de diseño es construir el sistema por capas, que nos perm
 
 ![Información](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/b80b5722-5b68-49c4-9264-8e76343b3831)
 
+
+Incluímos este diagrama de información para poder visualizar el flujo de información entre los diferentes componentes (microservicios)
+
+- Se ve como desde el componente de empresas vamos a registrar la información de los perfiles que va a solicitar para sus proyectos. 
+- También se puede visualizar como el micros servicio de aplicación va a enlazar la información entre todos los demás microservicios, ya que desde ahí se valida los candidatos que se asocian a una empresa y sobre las aplicaciones (En estado seleccionada) se hacen las evaluaciones de desempeño. 
+
+
 ### Despliegue de Microservicios
 
 ![Despliegue de Microservicios](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/75eeeecb-a102-416a-9a6a-2e14cfd146c5)
+
+En esta vista de despliegue se registran las siguientes decisiones de diseño:
+- El aplicativo será de estilo microservicios y no monolítico.
+- Se pueden ver las relaciones que tendran los microservicios.
+- Se puede ver que cada microservicios (Siempre y cuando necesite acceso a datos) tendrán su base de datos independiente aunque externa al microservicio con el fin de respetar la stateless de cada componente. 
+- Se puede ver el micro servicios que permitirá validar la autorización sobre un compoente y el microservicios que validará la integridad de cada informacieon que sea procesada por el sistema. 
+
+
 
 ### Dominio de Microservicios
 
 ![Dominio microservicios](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/702b9e5c-7e54-4f3a-9565-c194839076e6)
 
+- En este diagrama se puede ver el modelo de clases del aplicativo
+- Tambien se puede ver la relación de cada clase con el microservicio al que pertenece lo que nos ayuda a determinar en que base de datos va a encontrares la información. 
+
 ### Monitoreo
 
 ![Monitoreo](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/e7a7fa05-3f83-4261-b8e7-9a3a3f2c4a0f)
+
+
+
 
 ### Escalabilidad
 
