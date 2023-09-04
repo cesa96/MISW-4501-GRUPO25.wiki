@@ -47,11 +47,22 @@ En esta vista de despliegue se registran las siguientes decisiones de diseño:
 
 ### Monitoreo
 
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/2f7db24f-c5fd-4da0-8ac3-90b1aa2af4b4)
+
+
 ![Monitoreo](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/e7a7fa05-3f83-4261-b8e7-9a3a3f2c4a0f)
 
+- Con este diagrama de actividades correspondiente a la vista lógica hemos decidimos detallar como será el monitoreo de las funcionalidades de los microservicios apra que se garantice que el proceso correcto siempre esté disponible y así evitar fallas en los procesos. 
 
 
 
 ### Escalabilidad
 
 ![Escalabilidad](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/b076c135-0e89-4172-b83e-9d8ec984d159)
+
+Utilizamos este modelo para expresar las siguiente desiciones de arquitectura:
+
+- Se decide el modelo de microservicios para facilitar la escalabilidad
+- Se decide utilizar la plataforma AWS y el servicio EKS para favorecer la escalabilidad de los diferentes componentes.
+
+
