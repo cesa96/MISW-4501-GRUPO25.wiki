@@ -2,7 +2,7 @@ A continuación en encuentran los modelos de arquitectura del proyecto:
 
 ### Modelo de contexto
 
-![Modelo de Contexto](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/e63de592-827e-4585-ade7-04f671258aa7)
+![Modelo de Contexto](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/4751b689-735a-4258-917a-faa6ddbb73cb)
 
 El diagrama de contexto del proyecto representa de manera clara las relaciones entre los actores clave y los diversos componentes del sistema. Los actores, que incluyen al usuario administrador empresa cliente, usuario de selección de empresa cliente, usuarios funcionarios de ABC Jobs, directores de ABC Jobs y usuarios candidatos los cuales interactúan a través de dos portales principales: el portal de empresas y el portal de candidatos. Estos portales se conectan a través del módulo de búsqueda avanzada, lo que permite a las empresas clientes buscar y evaluar candidatos de manera eficiente. Además, ambos portales están vinculados al sistema contable y al sistema de gestión existente en ABC Jobs, lo que garantiza una integración efectiva y un flujo de información coherente en toda la organización. 
 
