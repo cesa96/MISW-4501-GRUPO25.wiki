@@ -66,3 +66,12 @@ Utilizamos este modelo para expresar las siguiente desiciones de arquitectura:
 - Se decide utilizar la plataforma AWS y el servicio EKS para favorecer la escalabilidad de los diferentes componentes.
 
 
+### Seguridad
+
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/73536bcd-8962-43db-9e35-45e1564eedca)
+
+- Se decide por el patron de autorizador para garantizar el acceso a los microservicios. 
+- Se decide utilizar el patrón de validador de integridad para garantizar la integridad de los datos del sistema a través de un microservicio que realice de forma independiente esta validación. 
+
+
+
