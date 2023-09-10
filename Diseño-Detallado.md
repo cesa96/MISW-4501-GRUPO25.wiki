@@ -2,7 +2,7 @@ A continuación en encuentra el enlace a los diagramas de diseño detallado del 
 
 ### Estilo N-Niveles
 
-![Estilo N-Niveles](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/c929bca7-c4a4-4103-90f3-e46d3de63a9b)
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/8036e0e6-7580-4dce-a567-d2b5c4ec5cdc)
 
 Una de las decisiones de diseño es construir el sistema por capas, que nos permitan dividir las responsabilidades. De tal manera que hemos combinado el estilo de microservicios con el estilo de capas. 
 
