@@ -48,6 +48,13 @@ En esta vista de despliegue se registran las siguientes decisiones de diseño:
 
 - Se aplicará para todos los componentes, con excepción de Búsqueda el patrón swith breaker,  cada microservicios asociado a un componente tendrá un microservicio adicional que hará de switch breaker entre el API GATEWAY y el componente. Dependiendo del estado (Close, open o half open) el switch solicitará respuesta (Close),  hará ping (half close),  o no se comunicará (open) con el componente. 
 
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/1bc2ad1a-577e-4a8a-939b-84d1e8ab9e92)
+
+- En el diagrama de estados se pueden ver los estados que se trabajaran en el patrón. 
+
+> - Close: Cuento el sistema está trabajando correctamente, o los errores no han alcanzado el límite definido
+> - Open: Se alcanza el límite de errores y el sistema no se comunicará con el componente del negocio. Cambiará a Half-open luego de un tiempo de espera
+> - Half-open: Hace ping hacia los componentes de negocio, si responden cambia a Close de lo contrario vuelve a OPEN. 
 
 
 
