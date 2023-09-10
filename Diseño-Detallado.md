@@ -65,7 +65,7 @@ En esta vista de despliegue se registran las siguientes decisiones de diseño:
 > - Cola de Búsquedas: Recibirá y almacenará las peticiones de búsqueda mientras son resueltas. 
 > - Motor de Búsqueda: Procesará las búsquedas que encuentre en la Cola de Búsquedas y registrará los resultados. 
 
-- La aplicación de este patrón permitirá evitar tiempos de espera del cliente al realizar búsquedas y bloqueos sobre los servicios que responden al api gateway favoreciendo de esta forma el atributo de calidad de Disponibilidad. 
+- La aplicación de este patrón permitirá evitar tiempos de espera del cliente al realizar búsquedas y bloqueos sobre los servicios que responden al api gateway favoreciendo de esta forma el atributo de calidad de desempeño en su dimesión de latencia. 
 
 
 ### Escalabilidad
