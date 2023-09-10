@@ -25,7 +25,7 @@ Incluimos este diagrama de información para poder visualizar el flujo de inform
 
 ### Despliegue de Microservicios
 
-![Despliegue de Microservicios](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/75eeeecb-a102-416a-9a6a-2e14cfd146c5)
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/c9566b8e-9de8-4907-a718-cf26081010f2)
 
 En esta vista de despliegue se registran las siguientes decisiones de diseño:
 - El aplicativo será de estilo microservicios y no monolítico.
