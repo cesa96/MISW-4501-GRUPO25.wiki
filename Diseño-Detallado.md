@@ -41,9 +41,14 @@ En esta vista de despliegue se registran las siguientes decisiones de diseño:
 - En este diagrama se puede ver el modelo de clases del aplicativo
 - También se puede ver la relación de cada clase con el microservicio al que pertenece lo que nos ayuda a determinar en que base de datos va a encontrares la información. 
 
-### Monitoreo
+### Monitoreo - Switch Breaker
 
-![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/2f7db24f-c5fd-4da0-8ac3-90b1aa2af4b4)
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/f130f780-116b-41d2-ad13-93bb066f88d3)
+
+
+- Se aplicará para todos los componentes, con excepción de Búsqueda el patrón swith breaker,  cada microservicios asociado a un componente tendrá un microservicio adicional que hará de switch breaker entre el API GATEWAY y el componente. Dependiendo del estado (Close, open o half open) el switch solicitará respuesta (Close),  hará ping (half close),  o no se comunicará (open) con el componente. 
+
+
 
 
 ![Monitoreo](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/e7a7fa05-3f83-4261-b8e7-9a3a3f2c4a0f)
