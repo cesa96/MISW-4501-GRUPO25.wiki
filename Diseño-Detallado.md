@@ -56,6 +56,16 @@ En esta vista de despliegue se registran las siguientes decisiones de diseño:
 > - Open: Se alcanza el límite de errores y el sistema no se comunicará con el componente del negocio. Cambiará a Half-open luego de un tiempo de espera
 > - Half-open: Hace ping hacia los componentes de negocio, si responden cambia a Close de lo contrario vuelve a OPEN. 
 
+### Búsquedasa - Publicador/Suscriptor
+
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/7b30a659-8899-48c8-9df4-ad5b64e52377)
+
+- El componente de búsqueda se dividirá en 3 componentes independientes para aplicar el patrón Publicador/Suscriptor
+> - Busqueda: Recibirá y responderá las peticiones del API Gateway. Publicará las búsquedas en la cola de búsqueda y leerá los resultados que registre el motor de búsqueda
+> - Cola de Búsquedas: Recibirá y almacenará las peticiones de búsqueda mientras son resueltas. 
+> - Motor de Búsqueda: Procesará las búsquedas que encuentre en la Cola de Búsquedas y registrará los resultados. 
+
+- La aplicación de este patrón permitirá evitar tiempos de espera del cliente al realizar búsquedas y bloqueos sobre los servicios que responden al api gateway favoreciendo de esta forma el atributo de calidad de Disponibilidad. 
 
 
 ### Escalabilidad
