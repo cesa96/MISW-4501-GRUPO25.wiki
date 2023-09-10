@@ -9,7 +9,8 @@ El diagrama de contexto del proyecto representa de manera clara las relaciones e
 
 ### Modelo funcional
 
-![Modelo funcional](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/722f418c-3d0d-4c54-a4a2-2cbaae97a38c)
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/4221ee98-ac6f-4d49-bfcd-1fbefaec5a13)
+
 
 El modelo funcional propuesto para el sistema destaca una organización clara y coherente de las funcionalidades clave. En el componente "Empresas", se agrupan las tareas de administración de empresas, selección de candidatos y evaluación de candidatos entre otras. Este componente se comunica con el componente "Candidatos", que abarca el registro de candidatos, pruebas, entrevistas y la búsqueda de candidatos, facilitando una gestión integral del proceso de reclutamiento. Este enfoque estructurado y modular del modelo funcional promete una gestión eficiente de talento tecnológico remoto, permitiendo un seguimiento y control precisos tanto de las empresas como de los candidatos en todo el ciclo de selección y evaluación.
 
