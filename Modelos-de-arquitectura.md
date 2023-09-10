@@ -20,6 +20,16 @@ El modelo funcional propuesto para el sistema destaca una organización clara y 
 
 En el contexto de este proyecto, se ha desarrollado un modelo de despliegue que establece una estructura de 4 servidores claramente definida para el sistema. En primer lugar el "Servidor Empresas", el "Servidor Selección", el "Servidor Candidatos" y Finalmente se encuentra el "Servidor Motor de Búsqueda". Este diseño de despliegue proporciona una base sólida y organizada para la implementación del sistema, asegurando una distribución efectiva de las funcionalidades en servidores dedicados, lo que facilita la gestión y el mantenimiento del proyecto en su totalidad.
 
+### Despliegue de Microservicios
+
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/89115318/c9566b8e-9de8-4907-a718-cf26081010f2)
+
+En esta vista de despliegue se registran las siguientes decisiones de diseño:
+- El aplicativo será de estilo microservicios y no monolítico.
+- Se pueden ver las relaciones que tendrán los microservicios.
+- Se puede ver que cada microservicio (Siempre y cuando necesite acceso a datos) tendrán su base de datos independiente aunque externa al microservicio con el fin de respetar la stateless de cada componente. 
+- Se puede ver el microservicio que permitirá validar la autorización sobre un componente y el microservicio que validará la integridad de cada información que sea procesada por el sistema. 
+
 ### Modelo de dominio
 
 ![Modelo de dominio](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/98d5adeb-0f7e-4cf6-9ab8-0194958eb3dd)
