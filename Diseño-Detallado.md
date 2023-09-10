@@ -58,12 +58,6 @@ En esta vista de despliegue se registran las siguientes decisiones de diseño:
 
 
 
-![Monitoreo](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/e7a7fa05-3f83-4261-b8e7-9a3a3f2c4a0f)
-
-- Con este diagrama de actividades correspondiente a la vista lógica hemos decidimos detallar como será el monitoreo de las funcionalidades de los microservicios para que se garantice que el proceso correcto siempre esté disponible y así evitar fallas en los procesos. 
-
-
-
 ### Escalabilidad
 
 ![Escalabilidad](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/b076c135-0e89-4172-b83e-9d8ec984d159)
