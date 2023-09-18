@@ -18,3 +18,6 @@ Planeación:
 * [Experimentos de arquitectura](experimentos-de-arquitectura)
 ***
 
+Ejecución Experimento:
+
+
