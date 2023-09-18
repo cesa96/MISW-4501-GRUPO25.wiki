@@ -16,11 +16,12 @@ Planeación:
 * [Modelos de Arquitectura](modelos-de-arquitectura)
 * [Diseño detallado](diseño-detallado)
 * [Experimentos de arquitectura](experimentos-de-arquitectura)
-***
 
 Ejecución Experimento:
 
 [Tareas Experimento](Ejecuci%C3%B3n-Experimiento)
+
+***
 
 
 
