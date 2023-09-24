@@ -1,3 +1,6 @@
+# PROPÓSITO DEL EXPERIMENTO
+Evaluar la capacidad de escalabilidad del sistema para determinar cómo responde a un incremento de 30 a 100 usuarios concurrentes y cuántas instancias se requieren para mantener un rendimiento óptimo. 
+
 # BASE DE DATOS
 
 Se creó una base de datos Postgres para soportar el experimento. 
@@ -62,6 +65,5 @@ En cada escenario se recolectaron los datos.
 - Se puede concluir que con una sola replica del microservicio el sistema responde en menos de 200 ms cuando se trabaja con 30 usuarios lo cual está de acuerdo con las medidas para el atributo de calidad de desempeño que se definió. 
 - Si esperamos que el usuario no vea impacto en su desempeño en los momentos picos de trabajo aun cuando hayan 100 usuarios conectados,  esperamos que el desempeño se mantenga en menos de 200 milisegundos. 
 - Dado lo anterior podemos concluir que mínimo de replicas para cada microservicio será de 1 lo que dará un desempeño acorde a los atributos de calidad. 
-- PAra mantener el desempeño cuando se escalen los usuarios hasta 100 se concluye que se deben usar 4 replicas de cada microservicio lo cual permitirá que los usuarios no vean disminución en el desempeño de la aplicación. 
-
+- Para mantener el desempeño cuando se escalen los usuarios hasta 100 se concluye que se deben usar 4 replicas de cada microservicio lo cual permitirá que los usuarios no vean disminución en el desempeño de la aplicación. 
 
