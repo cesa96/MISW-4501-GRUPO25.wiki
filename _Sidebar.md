@@ -24,7 +24,7 @@ Prototipos:
 
 Ejecución Experimento:
 
-* [Tareas Experimento](Ejecuci%C3%B3n-Experimiento)
+* [Tareas Experimento](Ejecución-Experimento)
 
 ***
 
