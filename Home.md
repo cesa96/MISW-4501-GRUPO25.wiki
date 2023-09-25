@@ -12,7 +12,7 @@ Proyecto: | ABC Jobs |
 | ------------------------------ | -----------                     | ----------- | ----------- |
 | César Hernán Garcia            | Team Member (Líder)             | ch.garciaa1@uniandes.edu.co | cesa96 |
 | Alvaro Andrés Pérez Avilan     | Team Member                     | aa.pereza1@uniandes.edu.co  | PereAnd |
-| Jorge Andres Cardona Ortiz     | Team Member (Coordinador)       | j.cardonao@uniandes.edu.co  | ingecar |
+| Jorge Andres Cardona Ortiz     | Team Member                     | j.cardonao@uniandes.edu.co  | ingecar |
 
 ## Acuerdos del equipo de trabajo
 
