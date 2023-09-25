@@ -22,9 +22,9 @@ Prototipos:
 * [Protitipo web](https://www.figma.com/file/GTb3ijCAXkyytjF8TkIg6F/UxDesign?type=design&node-id=5-3&mode=design&t=MY7RJ30p4ngF80lT-0)
 * [Protitipo movil](https://www.figma.com/file/GTb3ijCAXkyytjF8TkIg6F/UxDesign?type=design&node-id=0%3A1&mode=design&t=9W3WNQcZeSFGwshI-1)
 
-Ejecución Experimento:
+Experimento:
 
-* [Tareas Experimento](Ejecución-Experimento)
+* [Ejecución Experimento](Ejecución-Experimento)
 
 ***
 
