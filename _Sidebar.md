@@ -11,7 +11,7 @@ Planeación:
 * [Modelos de Arquitectura](modelos-de-arquitectura)
 * [Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BDCA22BA9-3E8F-4EE0-BDC3-A2A19C656FD5%7D&file=Experimentos.docx&action=default&mobileredirect=true)
 * [Diseño detallado](diseño-detallado)
-* [Estrategia de pruebas](Estrategia-de-Pruebas)
+* [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EWcPyM9eAP5MqsX__xpbtwsBzYrYBJXzmI5DjgtUPBvnhw?e=SbFHu8)
 * [Escenarios de calidad](escenarios-de-calidad)
 * [Backlog](https://proyectofinalgrupo25.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 * [Velocidad del equipo](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B747C99B7-C86A-40B9-8BC1-81AD1702E72C%7D&file=Velocidad%20del%20equipo.docx&action=default&mobileredirect=true)
