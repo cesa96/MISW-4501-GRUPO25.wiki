@@ -7,7 +7,7 @@ Gestión del proyecto:
 
 Planeación:
 
-* [Visión de Arquitectura](vision-de-arquitectura)
+* [Visión de Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EVNZEHVHoyhGs-oJMe5d330B2xqgUdRnoIPtwoBpoEf-cw?e=VvEFKV)
 * [Modelos de Arquitectura](modelos-de-arquitectura)
 * [Experimentos de arquitectura](experimentos-de-arquitectura)
 * [Diseño detallado](diseño-detallado)
