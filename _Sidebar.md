@@ -8,14 +8,14 @@ Gestión del proyecto:
 Planeación:
 
 * [Visión de Arquitectura](vision-de-arquitectura)
-* [Backlog](https://proyectofinalgrupo25.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
+* [Modelos de Arquitectura](modelos-de-arquitectura)
+* [Experimentos de arquitectura](experimentos-de-arquitectura)
+* [Diseño detallado](diseño-detallado)
 * [Estrategia de pruebas](Estrategia-de-Pruebas)
 * [Escenarios de calidad](escenarios-de-calidad)
+* [Backlog](https://proyectofinalgrupo25.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
 * [Velocidad del equipo](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B747C99B7-C86A-40B9-8BC1-81AD1702E72C%7D&file=Velocidad%20del%20equipo.docx&action=default&mobileredirect=true)
 * [Frameworks y Ambientes](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BE7CD2B32-CCD5-4C32-BEF8-CAA23D04D69E%7D&file=Definici%C3%B3n%20de%20Frameworks%20y%20ambientes.docx&action=default&mobileredirect=true)
-* [Modelos de Arquitectura](modelos-de-arquitectura)
-* [Diseño detallado](diseño-detallado)
-* [Experimentos de arquitectura](experimentos-de-arquitectura)
 
 Prototipos:
 
@@ -29,6 +29,12 @@ Experimento:
 Preparación Inicio Desarrollo
 
 * [Manual Técnico](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/Documents/Maestr%C3%ADa%20Ing%20Software/Proyecto%20final%201/Semana%208/Manual%20Te%CC%81cnico.docx?d=we3f8ff0a11474ed9aa722ba26a330775&csf=1&web=1&e=ul2Mc0)
+
+* [Manual de usuario]()
+
+* [Lecciones aprendidas]()
+
+* [Video presentación final]()
 
 ***
 
