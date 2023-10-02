@@ -10,6 +10,7 @@ Planeación:
 * [Visión de Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EVNZEHVHoyhGs-oJMe5d330B2xqgUdRnoIPtwoBpoEf-cw?e=VvEFKV)
 * [Modelos de Arquitectura](modelos-de-arquitectura)
 * [Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BDCA22BA9-3E8F-4EE0-BDC3-A2A19C656FD5%7D&file=Experimentos.docx&action=default&mobileredirect=true)
+* [Ejecución del Experimento](Ejecución-Experimento)
 * [Diseño detallado](diseño-detallado)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EWcPyM9eAP5MqsX__xpbtwsBzYrYBJXzmI5DjgtUPBvnhw?e=SbFHu8)
 * [Backlog](https://proyectofinalgrupo25.atlassian.net/jira/software/projects/ABC/boards/1/backlog)
@@ -20,10 +21,6 @@ Prototipos:
 
 * [Protitipo web](https://www.figma.com/file/GTb3ijCAXkyytjF8TkIg6F/UxDesign?type=design&node-id=5-3&mode=design&t=MY7RJ30p4ngF80lT-0)
 * [Protitipo movil](https://www.figma.com/file/GTb3ijCAXkyytjF8TkIg6F/UxDesign?type=design&node-id=0%3A1&mode=design&t=9W3WNQcZeSFGwshI-1)
-
-Experimento:
-
-* [Experimento](Ejecución-Experimento)
 
 Preparación Inicio Desarrollo
 
