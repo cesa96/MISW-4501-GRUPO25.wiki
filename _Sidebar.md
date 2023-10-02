@@ -29,11 +29,8 @@ Experimento:
 Preparación Inicio Desarrollo
 
 * [Manual Técnico](https://uniandes-my.sharepoint.com/:w:/r/personal/aa_pereza1_uniandes_edu_co/Documents/Maestr%C3%ADa%20Ing%20Software/Proyecto%20final%201/Semana%208/Manual%20Te%CC%81cnico.docx?d=we3f8ff0a11474ed9aa722ba26a330775&csf=1&web=1&e=ul2Mc0)
-
 * [Manual de usuario]()
-
 * [Lecciones aprendidas]()
-
 * [Video presentación final]()
 
 ***
