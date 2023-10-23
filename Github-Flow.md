@@ -25,7 +25,7 @@ Ejemplo: `feature-ep17-ver-detalle-de-album`
 
 ## Flujo
 
-![gitflow](https://user-images.githubusercontent.com/98676704/187012928-644818d6-f3cb-4923-b56c-e42ea12dfc5f.jpg)
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/36201331/10840fae-c88f-40fd-afc6-e97e152b47b5)
   
 ## Acuerdos
   
