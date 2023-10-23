@@ -14,7 +14,7 @@ Las ramas feature se deben crear con la siguiente estructura:
 
 Ejemplo: `FrontEnd-ABC-30`
 
-## Flujo de trabajo
+## Flujo de trabajo (Gitlab Flow)
 
 <img width="940" alt="Screenshot 2023-10-22 at 7 40 16 PM" src="https://github.com/cesa96/MISW-4501-GRUPO25/assets/36201331/f43cde3e-c16b-49be-8e77-0937838583c5">
 
