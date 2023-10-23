@@ -35,6 +35,12 @@ Preparación Inicio Desarrollo
 * [Lecciones aprendidas](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EVHzZcIRlQJEq26W2YNv5-sBOocjPUZNSCRDwzwipDAu4w?e=iHsTpB)
 * [Video presentación final]()
 
+Sprint 1
+
+* [Evidencia de pruebas](pruebas-sprint-1)
+
+
+
 ***
 
 
