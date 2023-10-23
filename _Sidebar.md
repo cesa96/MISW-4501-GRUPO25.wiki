@@ -38,7 +38,7 @@ Preparación Inicio Desarrollo
 Sprint 1
 
 * [Evidencia de pruebas](pruebas-sprint-1)
-
+* [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNX2K6cs=/)
 
 
 ***
