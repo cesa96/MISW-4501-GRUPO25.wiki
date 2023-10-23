@@ -1,11 +1,3 @@
-## Repositorios
-
-|Nombre   |Ubicación (url/directorio)   |Propósito   |
-|---|---|---|
-| criverao/ingsoft-app-mobiles | https://github.com/criverao/ingsoft-app-mobiles  | Repositorio de la aplicación front-end del proyecto   |
-| TheSoftwareDesignLab/BackVynils | https://github.com/TheSoftwareDesignLab/BackVynils | Repositorio de la API del proyecto |
-
-  
 ## Ramas
   
 |Nombre rama   |Propósito   |
@@ -25,7 +17,7 @@ Ejemplo: `feature-ep17-ver-detalle-de-album`
 
 ## Flujo
 
-![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/36201331/10840fae-c88f-40fd-afc6-e97e152b47b5)
+<img width="940" alt="Screenshot 2023-10-22 at 7 40 16 PM" src="https://github.com/cesa96/MISW-4501-GRUPO25/assets/36201331/f43cde3e-c16b-49be-8e77-0937838583c5">
   
 ## Acuerdos
   
