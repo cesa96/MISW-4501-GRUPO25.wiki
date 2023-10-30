@@ -21,6 +21,7 @@ Ejemplo: `FrontEnd-ABC-30`
 ### Evidencia del flujo trabajo
 
 ![Flujo de trabajo](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/ecba226b-d035-442b-bbe3-975ac8bad803)
+https://github.com/cesa96/MISW-4501-GRUPO25/branches
 
 ## Acuerdos
   
