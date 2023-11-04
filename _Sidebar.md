@@ -47,7 +47,7 @@ Sprint 1
 
 Sprint 2
 
-* [Evidencia de pruebas moviles](pruebas-sprint-mov-2)
+* [Evidencia de pruebas moviles](pruebas‐sprint‐mov‐2)
 
 
 
