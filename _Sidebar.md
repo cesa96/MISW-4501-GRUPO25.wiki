@@ -40,6 +40,16 @@ Sprint 1
 * [Evidencia de pruebas](pruebas-sprint-1)
 * [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNX2K6cs=/)
 
+Sprint 1
+
+* [Evidencia de pruebas](pruebas-sprint-1)
+* [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNX2K6cs=/)
+
+Sprint 2
+
+* [Evidencia de pruebas moviles](pruebas-sprint-mov-2)
+
+
 
 ***
 
