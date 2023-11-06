@@ -1,3 +1,8 @@
+## Evidencia de pruebas
+
+### Documento con los resultados de las pruebas
+[Estrategia de pruebas - Sprint 2](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EcoszQrrWaJAh6U0criVr0IBF08D6OHuAx7dFdUp4w_SWg)
+
 # Pruebas Kotlin 
 
 Se ejecutan las pruebas sobre las tareas ABC-95 y ABC-97
