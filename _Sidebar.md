@@ -42,7 +42,7 @@ Sprint 1
 
 Sprint 2
 
-* [Evidencia de pruebas móviles](pruebas‐sprint‐mov‐2)
+* [Evidencia de pruebas](pruebas‐sprint‐mov‐2)
 * [Retrospectiva Sprint 2](https://miro.com/app/board/uXjVNS_xK7I=/)
 
 ***
