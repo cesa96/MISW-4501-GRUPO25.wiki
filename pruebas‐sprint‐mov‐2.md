@@ -18,6 +18,10 @@ Ejecución de pruebas de Angular con Karma
 
 https://github.com/cesa96/MISW-4501-GRUPO25/actions/runs/6764811978/job/18383607533
 
+Ejecución de pruebas automatizadas con Playwright
+
+![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/36201331/65422e90-57e0-4b32-b7d6-01876664ef56)
+
 # Pruebas Flask
 
 Ejecución de pruebas del backend en Flask
@@ -31,4 +35,7 @@ Microservicio Candidatos:
 ![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/98660364/b7d90efb-8f9c-49cf-8d78-304f2f306b85)
 
 https://github.com/cesa96/MISW-4501-GRUPO25/actions/runs/6764811980/job/18383607527
+
+
+
 
