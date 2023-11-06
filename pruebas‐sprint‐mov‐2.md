@@ -26,6 +26,7 @@ https://github.com/cesa96/MISW-4501-GRUPO25/actions/runs/6764811978/job/18383607
 Ejecución de pruebas automatizadas con Playwright
 
 ![image](https://github.com/cesa96/MISW-4501-GRUPO25/assets/36201331/65422e90-57e0-4b32-b7d6-01876664ef56)
+https://github.com/cesa96/MISW-4501-GRUPO25/tree/main/webApp/test
 
 # Pruebas Flask
 
