@@ -56,5 +56,5 @@ Sprint 3
 
 ***
 
-* [Video Presentación final del proyecto]()
+* [Presentación final del proyecto]()
 
