@@ -49,6 +49,7 @@ Sprint 2
 
 Sprint 3
 
+* [Manual técnico](https://uniandes-my.sharepoint.com/:w:/g/personal/aa_pereza1_uniandes_edu_co/EVccZDh4EmtCjWTrcnAKUwoBtoYAErrBAVWQT7Tm06l5KA?e=nrkeuX)
 * [Manuales de usuario](Manuales-de-usuario-final)
 * [Evidencia de pruebas](pruebas-sprint-3)
 * [Retrospectiva Sprint 3](https://miro.com/app/board/uXjVNK9arzY=/)
