@@ -50,7 +50,7 @@ Sprint 2
 Sprint 3
 
 * [Evidencia de pruebas]()
-* [Retrospectiva Sprint 3]()
+* [Retrospectiva Sprint 3](https://miro.com/app/board/uXjVNK9arzY=/)
 * [Video presentación Sprint]()
 
 [Video Presentación final del proyecto]()
