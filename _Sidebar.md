@@ -39,19 +39,19 @@ Sprint 1
 
 * [Evidencia de pruebas](pruebas-sprint-1)
 * [Retrospectiva Sprint 1](https://miro.com/app/board/uXjVNX2K6cs=/)
-* [Video Presentación Sprint]()
+* [Video Cierre Sprint]()
 
 Sprint 2
 
 * [Evidencia de pruebas](pruebas‐sprint‐mov‐2)
 * [Retrospectiva Sprint 2](https://miro.com/app/board/uXjVNS_xK7I=/)
-* [Video Presentación Sprint]()
+* [Video Cierre Sprint]()
 
 Sprint 3
 
 * [Evidencia de pruebas]()
 * [Retrospectiva Sprint 3](https://miro.com/app/board/uXjVNK9arzY=/)
-* [Video presentación Sprint]()
+* [Video Cierre Sprint]()
 
 [Video Presentación final del proyecto]()
 
