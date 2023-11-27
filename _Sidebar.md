@@ -53,9 +53,8 @@ Sprint 3
 * [Retrospectiva Sprint 3](https://miro.com/app/board/uXjVNK9arzY=/)
 * [Video Cierre Sprint]()
 * [Documentación final]()
-[Video Presentación final del proyecto]()
 
 ***
 
-
+* [Video Presentación final del proyecto]()
 
