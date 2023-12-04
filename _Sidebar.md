@@ -57,5 +57,5 @@ Sprint 3
 
 ***
 
-* [Presentación final del proyecto]()
+* [Presentación final del proyecto](https://uniandes.voicethread.com/share/25557225/)
 
