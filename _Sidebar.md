@@ -53,7 +53,7 @@ Sprint 3
 * [Manuales de usuario](Manuales-de-usuario-final)
 * [Evidencia de pruebas](pruebas-sprint-3)
 * [Retrospectiva Sprint 3](https://miro.com/app/board/uXjVNK9arzY=/)
-* [Video Cierre Sprint]()
+* [Video Cierre Sprint](https://uniandes.voicethread.com/share/25511280/)
 
 ***
 
